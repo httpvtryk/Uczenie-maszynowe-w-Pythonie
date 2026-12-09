@@ -44,9 +44,7 @@ Najważniejsze cechy:
 ├── scoring_kredytowy.ipynb   # cały projekt: EDA → cechy → modele → CV → strojenie → test → interpretacja
 ├── raport.pdf                # raport z projektu
 ├── requirements.txt          # wersje bibliotek
-├── data/README.md            # skąd i jak pobrać dane
-├── figures/                  # wykresy – tworzone przy uruchomieniu notebooka
-└── results/                  # tabele wyników – tworzone przy uruchomieniu notebooka
+└── data/README.md            # skąd i jak pobrać dane
 ```
 
 ## Dane
