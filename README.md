@@ -45,8 +45,8 @@ Najważniejsze cechy:
 ├── raport.pdf                # raport z projektu
 ├── requirements.txt          # wersje bibliotek
 ├── data/README.md            # skąd i jak pobrać dane
-├── figures/                  # wykresy generowane przez notebook
-└── results/                  # tabele wyników generowane przez notebook
+├── figures/                  # wykresy – tworzone przy uruchomieniu notebooka
+└── results/                  # tabele wyników – tworzone przy uruchomieniu notebooka
 ```
 
 ## Dane
