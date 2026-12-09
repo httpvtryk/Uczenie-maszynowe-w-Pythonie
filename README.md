@@ -43,6 +43,7 @@ Najważniejsze cechy:
 ```
 ├── scoring_kredytowy.ipynb   # cały projekt: EDA → cechy → modele → CV → strojenie → test → interpretacja
 ├── raport.pdf                # raport z projektu
+├── prezentacja.pptx          # slajdy na prezentację (8–10 min)
 ├── requirements.txt          # wersje bibliotek
 └── data/README.md            # skąd i jak pobrać dane
 ```
